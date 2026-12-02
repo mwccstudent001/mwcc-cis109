@@ -3,7 +3,7 @@ import uuid
 class Book:
 
     #Default constructor
-    def __init__():
+    def __init__(self):
         self.title = ''
         self.author = ''
         self.genre = ''
@@ -12,13 +12,11 @@ class Book:
         self.__borrower = ''
     
     #Creating a book
-    def __init__(self, title, author, genre, ID, state, borrower):
+    def __init__(self, title, author, genre, ID = str(uuid.uuid4()), state='CHECKED IN'):
         self.title = title
         self.author = author
         self.genre = genre
-        self.ID = str(uuid.uuid4())
-        self.__state = state
-        self.__borrower = borrower
+        self.__borrower = ''
 
     def check_in(self, borrower):
         self.__state = 'CHECKED IN'

@@ -1,10 +1,10 @@
-from book import book
+from book import Book
 
-class library:
+class Library:
     
     #Default constructor
     def __init__(self):
-        pass
+        self.books = []
 
     def add_book(self, book):
         pass
